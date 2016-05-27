@@ -24,6 +24,7 @@ sudo apt-get install jenkins
 
 3. 在execute shell 中填写：
 chmod +x gradlew
+
 ./gradlew assembleDebug
 
 如
@@ -44,4 +45,6 @@ chmod +x gradlew
 
 
 ./gradlew uninstallRelease 卸载Release模式包
+
+
 4.
