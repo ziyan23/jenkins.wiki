@@ -16,3 +16,5 @@ sudo apt-get update
 sudo apt-get install jenkins
 
 [哥哥的jenkins地址](http://45.32.54.208:8080/)
+
+## jenkins 上android打包
