@@ -95,3 +95,8 @@ Then change the ownership of Jenkins home, webroot and logs：
 `service jenkins restart`
 
 `ps -ef | grep jenkins`
+
+7. apk包存放位置
+
+/var/lib/jenkins/workspace/testapp/app/build/outputs/apk#
+
