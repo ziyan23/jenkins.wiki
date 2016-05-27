@@ -17,21 +17,21 @@ Welcome to the jenkins wiki!
 ## jenkins 上android打包
 1. 在jenkins上新建一个软件项目
 
-2. 在源码管理中选择git（如果是github上的一定要填写URL，填写git@github.com 无法成功）
+1. 在源码管理中选择git（如果是github上的一定要填写URL，填写git@github.com 无法成功）
 
-3. 在execute shell 中填写：
+1. 在execute shell 中填写：
 
-    chmod +x gradlew
-    ./gradlew assembleDebug
+        chmod +x gradlew
+        ./gradlew assembleDebug
 
-如
+    如
 
-    ./gradlew assembleDebug 编译并打Debug包
-    ./gradlew assemblexiaomiDebug 编译并打xiaomi的debug包，其他类似
-    ./gradlew assembleRelease 编译并打Release的包
-    ./gradlew assemblexiaomiRelease 编译并打xiaomi的Release包，其他类似
-    ./gradlew installRelease Release模式打包并安装
-    ./gradlew uninstallRelease 卸载Release模式包
+        ./gradlew assembleDebug 编译并打Debug包
+        ./gradlew assemblexiaomiDebug 编译并打xiaomi的debug包，其他类似
+        ./gradlew assembleRelease 编译并打Release的包
+        ./gradlew assemblexiaomiRelease 编译并打xiaomi的Release包，其他类似
+        ./gradlew installRelease Release模式打包并安装
+        ./gradlew uninstallRelease 卸载Release模式包
 
 
 4.在jenkins上安装sdk
@@ -40,12 +40,11 @@ Welcome to the jenkins wiki!
 
 5. 配置ANDROID_HOME和JAVA_HOME
 
-    vim ~/.bashrc
-    export PATH=${PATH}:$HOME/android-workspace/sdk/android-sdk-linux/platform-tools:$HOME/android-    workspace/sdk/android-sdk-linux/tools
-    export ANDROID_HOME=$HOME/android-workspace/sdk/android-sdk-linux/
-    export JAVA_HOME=/usr/lib/jvm/default-java/
-    source ~/.bashrc
-使.bashrc文件生效
+        vim ~/.bashrc
+        export PATH=${PATH}:$HOME/android-workspace/sdk/android-sdk-linux/platform-tools:$HOME/android-workspace/sdk/android-sdk-linux/tools
+        export ANDROID_HOME=$HOME/android-workspace/sdk/android-sdk-linux/
+        export JAVA_HOME=/usr/lib/jvm/default-java/
+        source ~/.bashrc 使.bashrc文件生效
 
 6.  如果jenkins读不到目录，则修改jenkins服务已root身份运行
 
