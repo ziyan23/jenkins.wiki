@@ -52,7 +52,7 @@ Then change the ownership of Jenkins home, webroot and logs：
     chown -R root:root /var/cache/jenkins
     chown -R root:root /var/log/jenkins
 
-Restart Jenkins and check the user has been changed：
+  Restart Jenkins and check the user has been changed：
 
     service jenkins restart
     ps -ef | grep jenkins
