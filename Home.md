@@ -63,3 +63,6 @@ export ANDROID_HOME=$HOME/android-workspace/sdk/android-sdk-linux/
 
 export JAVA_HOME=/usr/lib/jvm/default-java/
 
+`source ~/.bashrc`
+使.bashrc文件生效
+
