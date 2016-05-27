@@ -66,3 +66,13 @@ export JAVA_HOME=/usr/lib/jvm/default-java/
 `source ~/.bashrc`
 使.bashrc文件生效
 
+6.  如果jenkins读不到目录，则修改jenkins服务已root身份运行
+
+[jenkins as a root user](http://stackoverflow.com/questions/29926773/run-shell-command-in-jenkins-as-root-user)
+
+ubuntu : 
+
+`vim /etc/default/jenkins`
+
+`JENKINS_USER=root`
+`JENKINS_GROUP=root`
