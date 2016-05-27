@@ -62,3 +62,5 @@ export PATH=${PATH}:$HOME/android-workspace/sdk/android-sdk-linux/platform-tools
 export ANDROID_HOME=$HOME/android-workspace/sdk/android-sdk-linux/
 
 export JAVA_HOME=/usr/lib/jvm/default-java/
+
+`dd`
