@@ -58,8 +58,8 @@
 
   Restart Jenkins and check the user has been changed：
 
-    service jenkins restart
-    ps -ef | grep jenkins
+        service jenkins restart
+        ps -ef | grep jenkins
 
 1. apk包存放位置
 
