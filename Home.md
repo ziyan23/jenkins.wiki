@@ -1,4 +1,3 @@
-Welcome to the jenkins wiki!
 ## 安装jenkins
 [安装jenkins教程](https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu)
 ### installation
@@ -34,11 +33,11 @@ Welcome to the jenkins wiki!
         ./gradlew uninstallRelease 卸载Release模式包
 
 
-4.在jenkins上安装sdk
+1.在jenkins上安装sdk
 
-[ubuntu14.04-command-line-install-android-sdk](https://gist.github.com/wenzhixin/43cf3ce909c24948c6e7)
+    [ubuntu14.04-command-line-install-android-sdk](https://gist.github.com/wenzhixin/43cf3ce909c24948c6e7)
 
-5. 配置ANDROID_HOME和JAVA_HOME
+1.配置ANDROID_HOME和JAVA_HOME
 
         vim ~/.bashrc
         export PATH=${PATH}:$HOME/android-workspace/sdk/android-sdk-linux/platform-tools:$HOME/android-workspace/sdk/android-sdk-linux/tools
@@ -46,21 +45,16 @@ Welcome to the jenkins wiki!
         export JAVA_HOME=/usr/lib/jvm/default-java/
         source ~/.bashrc 使.bashrc文件生效
 
-6.  如果jenkins读不到目录，则修改jenkins服务已root身份运行
+1.如果jenkins读不到目录，则修改jenkins服务已root身份运行
 
 [jenkins as a root user](http://stackoverflow.com/questions/29926773/run-shell-command-in-jenkins-as-root-user)
 
 ubuntu : 
-
     vim /etc/default/jenkins
 
-JENKINS_NAME = $NAME 改为
+JENKINS_NAME = $NAME 改为JENKINS_USER=root
 
-    JENKINS_USER=root
-
-JENKINS_GRUOP=$NAME 改为
-
-    JENKINS_GROUP=root
+JENKINS_GRUOP=$NAME 改为 JENKINS_GROUP=root
 
 Then change the ownership of Jenkins home, webroot and logs：
 
@@ -73,7 +67,7 @@ Then change the ownership of Jenkins home, webroot and logs：
     service jenkins restart
     ps -ef | grep jenkins
 
-7. apk包存放位置
+1.apk包存放位置
 
     /var/lib/jenkins/workspace/testapp/app/build/outputs/apk
 
