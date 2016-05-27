@@ -82,11 +82,15 @@ JENKINS_GRUOP=$NAME 改为
 
 `JENKINS_GROUP=root`
 
+Then change the ownership of Jenkins home, webroot and logs：
+
 `chown -R root:root /var/lib/jenkins`
 
 `chown -R root:root /var/cache/jenkins`
 
 `chown -R root:root /var/log/jenkins`
+
+ Restart Jenkins and check the user has been changed：
 
 `service jenkins restart`
 
