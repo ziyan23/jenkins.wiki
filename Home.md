@@ -51,3 +51,14 @@ chmod +x gradlew
 4.在jenkins上安装sdk
 
 [ubuntu14.04-command-line-install-android-sdk](https://gist.github.com/wenzhixin/43cf3ce909c24948c6e7)
+
+5. 配置ANDROID_HOME和JAVA_HOME
+
+vim ~/.bashrc 
+
+
+export PATH=${PATH}:$HOME/android-workspace/sdk/android-sdk-linux/platform-tools:$HOME/android-workspace/sdk/android-sdk-linux/tools
+
+export ANDROID_HOME=$HOME/android-workspace/sdk/android-sdk-linux/
+
+export JAVA_HOME=/usr/lib/jvm/default-java/
