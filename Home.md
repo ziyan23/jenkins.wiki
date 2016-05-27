@@ -87,3 +87,7 @@ JENKINS_GRUOP=$NAME 改为
 `chown -R root:root /var/cache/jenkins`
 
 `chown -R root:root /var/log/jenkins`
+
+`service jenkins restart`
+
+`ps -ef | grep jenkins`
