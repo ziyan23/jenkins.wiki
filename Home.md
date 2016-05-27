@@ -74,8 +74,14 @@ ubuntu :
 
 `vim /etc/default/jenkins`
 
-JENKINS_NAME = $NAME
+JENKINS_NAME = $NAME 改为
+
 `JENKINS_USER=root`
 
-JENKINS_GRUOP=$NAME
+JENKINS_GRUOP=$NAME 改为
+
 `JENKINS_GROUP=root`
+
+`chown -R root:root /var/lib/jenkins
+chown -R root:root /var/cache/jenkins
+chown -R root:root /var/log/jenkins`
