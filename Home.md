@@ -48,4 +48,6 @@ chmod +x gradlew
 ./gradlew uninstallRelease 卸载Release模式包
 
 
-4.
+4.在jenkins上安装sdk
+
+[ubuntu14.04-command-line-install-android-sdk](https://gist.github.com/wenzhixin/43cf3ce909c24948c6e7)
