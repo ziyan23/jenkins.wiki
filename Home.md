@@ -25,3 +25,23 @@ sudo apt-get install jenkins
 3. 在execute shell 中填写：
 chmod +x gradlew
 ./gradlew assembleDebug
+
+如
+
+./gradlew assembleDebug 编译并打Debug包
+
+
+./gradlew assemblexiaomiDebug 编译并打xiaomi的debug包，其他类似
+
+
+./gradlew assembleRelease 编译并打Release的包
+
+
+./gradlew assemblexiaomiRelease 编译并打xiaomi的Release包，其他类似
+
+
+./gradlew installRelease Release模式打包并安装
+
+
+./gradlew uninstallRelease 卸载Release模式包
+4.
