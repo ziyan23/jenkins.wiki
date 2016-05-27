@@ -29,16 +29,16 @@
         ./gradlew assemblexiaomiRelease 编译并打xiaomi的Release包，其他类似
         ./gradlew installRelease Release模式打包并安装
         ./gradlew uninstallRelease 卸载Release模式包
-1.在jenkins上安装sdk
+1. 在jenkins上安装sdk
     [ubuntu14.04-command-line-install-android-sdk](https://gist.github.com/wenzhixin/43cf3ce909c24948c6e7)
-1.配置ANDROID_HOME和JAVA_HOME
+1. 配置ANDROID_HOME和JAVA_HOME
         vim ~/.bashrc
         export PATH=${PATH}:$HOME/android-workspace/sdk/android-sdk-linux/platform-tools:$HOME/android-workspace/sdk/android-sdk-linux/tools
         export ANDROID_HOME=$HOME/android-workspace/sdk/android-sdk-linux/
         export JAVA_HOME=/usr/lib/jvm/default-java/
         source ~/.bashrc 使.bashrc文件生效
 
-1.如果jenkins读不到目录，则修改jenkins服务已root身份运行
+1. 如果jenkins读不到目录，则修改jenkins服务已root身份运行
 [jenkins as a root user](http://stackoverflow.com/questions/29926773/run-shell-command-in-jenkins-as-root-user)
 ubuntu : 
     vim /etc/default/jenkins
@@ -57,7 +57,7 @@ Restart Jenkins and check the user has been changed：
     service jenkins restart
     ps -ef | grep jenkins
 
-1.apk包存放位置
+1. apk包存放位置
 
     /var/lib/jenkins/workspace/testapp/app/build/outputs/apk
 
