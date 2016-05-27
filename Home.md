@@ -14,3 +14,5 @@ sudo apt-get install jenkins
 sudo apt-get update
 
 sudo apt-get install jenkins
+
+[哥哥的jenkins地址](http://45.32.54.208:8080/)
