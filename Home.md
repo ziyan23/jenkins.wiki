@@ -2,18 +2,18 @@ Welcome to the jenkins wiki!
 ## 安装jenkins
 [安装jenkins教程](https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu)
 ### installation
-wget -q -O - https://jenkins-ci.org/debian/jenkins-ci.org.key | sudo apt-key add -
+`wget -q -O - https://jenkins-ci.org/debian/jenkins-ci.org.key | sudo apt-key add -`
 
-sudo sh -c 'echo deb http://pkg.jenkins-ci.org/debian-stable binary/ > /etc/apt/sources.list.d/jenkins.list'
+`sudo sh -c 'echo deb http://pkg.jenkins-ci.org/debian-stable binary/ > /etc/apt/sources.list.d/jenkins.list'`
 
-sudo apt-get update
+`sudo apt-get update`
 
-sudo apt-get install jenkins
+`sudo apt-get install jenkins`
 
 ### upgrade
-sudo apt-get update
+`sudo apt-get update`
 
-sudo apt-get install jenkins
+`sudo apt-get install jenkins`
 
 [哥哥的jenkins地址](http://45.32.54.208:8080/)
 
@@ -24,9 +24,9 @@ sudo apt-get install jenkins
 
 3. 在execute shell 中填写：
 
-chmod +x gradlew
+`chmod +x gradlew`
 
-./gradlew assembleDebug
+`./gradlew assembleDebug`
 
 如
 
@@ -54,7 +54,7 @@ chmod +x gradlew
 
 5. 配置ANDROID_HOME和JAVA_HOME
 
-vim ~/.bashrc 
+`vim ~/.bashrc `
 
 
 export PATH=${PATH}:$HOME/android-workspace/sdk/android-sdk-linux/platform-tools:$HOME/android-workspace/sdk/android-sdk-linux/tools
@@ -63,4 +63,3 @@ export ANDROID_HOME=$HOME/android-workspace/sdk/android-sdk-linux/
 
 export JAVA_HOME=/usr/lib/jvm/default-java/
 
-`dd`
