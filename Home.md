@@ -74,5 +74,8 @@ ubuntu :
 
 `vim /etc/default/jenkins`
 
+JENKINS_NAME = $NAME
 `JENKINS_USER=root`
+
+JENKINS_GRUOP=$NAME
 `JENKINS_GROUP=root`
