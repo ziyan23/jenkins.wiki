@@ -18,3 +18,8 @@ sudo apt-get install jenkins
 [哥哥的jenkins地址](http://45.32.54.208:8080/)
 
 ## jenkins 上android打包
+1. 在jenkins上新建一个软件项目
+2. 在源码管理中选择git（如果是github上的一定要填写URL，填写git@github.com 无法成功）
+3. 在execute shell 中填写：
+chmod +x gradlew
+./gradlew assembleDebug
