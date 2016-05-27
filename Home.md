@@ -23,6 +23,7 @@ sudo apt-get install jenkins
 2. 在源码管理中选择git（如果是github上的一定要填写URL，填写git@github.com 无法成功）
 
 3. 在execute shell 中填写：
+
 chmod +x gradlew
 
 ./gradlew assembleDebug
