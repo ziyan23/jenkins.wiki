@@ -39,25 +39,25 @@
         source ~/.bashrc 使.bashrc文件生效
 
 1. 如果jenkins读不到目录，则修改jenkins服务已root身份运行
-    [jenkins as a root user](http://stackoverflow.com/questions/29926773/run-shell-command-in-jenkins-as-root-user)
+        [jenkins as a root user](http://stackoverflow.com/questions/29926773/run-shell-command-in-jenkins-as-root-user)
     ubuntu : 
-    vim /etc/default/jenkins
+        vim /etc/default/jenkins
 
-    JENKINS_NAME = $NAME 改为JENKINS_USER=root
-    JENKINS_GRUOP=$NAME 改为 JENKINS_GROUP=root
+        JENKINS_NAME = $NAME 改为JENKINS_USER=root
+        JENKINS_GRUOP=$NAME 改为 JENKINS_GROUP=root
 
  Then change the ownership of Jenkins home, webroot and logs：
 
-    chown -R root:root /var/lib/jenkins
-    chown -R root:root /var/cache/jenkins
-    chown -R root:root /var/log/jenkins
+        chown -R root:root /var/lib/jenkins
+        chown -R root:root /var/cache/jenkins
+        chown -R root:root /var/log/jenkins
 
   Restart Jenkins and check the user has been changed：
 
-    service jenkins restart
-    ps -ef | grep jenkins
+        service jenkins restart
+        ps -ef | grep jenkins
 
 1. apk包存放位置
 
-    /var/lib/jenkins/workspace/testapp/app/build/outputs/apk
+        /var/lib/jenkins/workspace/testapp/app/build/outputs/apk
 
