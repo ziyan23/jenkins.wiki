@@ -41,7 +41,7 @@
 
 1. 如果jenkins读不到目录，则修改jenkins服务已root身份运行
 
-        [jenkins as a root user](http://stackoverflow.com/questions/29926773/run-shell-command-in-jenkins-as-root-user)
+    [jenkins as a root user](http://stackoverflow.com/questions/29926773/run-shell-command-in-jenkins-as-root-user)
 
     ubuntu : 
 
